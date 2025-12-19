@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasi Kultur - Nasi Kulit Ayam dan Telur Mertoyudan</title>
+    <meta name="description" content="Nasi Kultur Mertoyudan. Spesialis Nasi Kulit Ayam Krispi dan Telur. Pesan antar via GrabFood, GoFood, ShopeeFood atau gabung kemitraan Franchise.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        kulturRed: '#8B0000',
+                        kulturYellow: '#FFC107',
+                        kulturCream: '#FFFBEB',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-kulturCream text-gray-800 font-sans scroll-smooth">
+
+    <nav class="bg-kulturRed text-white fixed w-full z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="logo.png" alt="Logo Nasi Kultur" class="h-12 w-auto bg-white rounded-full p-1">
+                <span class="font-bold text-xl tracking-wide hidden sm:block">NASI KULTUR</span>
+            </a>
+
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-kulturYellow transition">Beranda</a>
+                <a href="#menu" class="hover:text-kulturYellow transition">Menu</a>
+                <a href="#order" class="hover:text-kulturYellow transition">Order Online</a>
+                <a href="#franchise" class="hover:text-kulturYellow transition">Franchise</a>
+                <a href="#contact" class="hover:text-kulturYellow transition">Kontak</a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-2xl focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-red-900 pb-4 shadow-inner">
+            <a href="#home" class="block px-4 py-2 hover:bg-red-800 border-b border-red-800">Beranda</a>
+            <a href="#menu" class="block px-4 py-2 hover:bg-red-800 border-b border-red-800">Menu</a>
+            <a href="#order" class="block px-4 py-2 hover:bg-red-800 border-b border-red-800">Order Online</a>
+            <a href="#franchise" class="block px-4 py-2 hover:bg-red-800 border-b border-red-800">Franchise</a>
+            <a href="#contact" class="block px-4 py-2 hover:bg-red-800">Kontak</a>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-4 bg-gradient-to-b from-kulturRed to-red-700 text-white text-center">
+        <div class="container mx-auto max-w-4xl">
+            <img src="logo.png" alt="Nasi Kultur Logo" class="w-32 mx-auto mb-6 bg-white rounded-full p-2 shadow-xl animate-bounce">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 uppercase tracking-tight">Pelopor Nasi Kulit & Telur</h1>
+            <p class="text-lg md:text-xl mb-8 opacity-90">"Renyah, Gurih, dan Bikin Nagih di Setiap Suapan! Kini hadir di Mertoyudan."</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#order" class="bg-kulturYellow text-red-900 font-bold py-3 px-8 rounded-full hover:bg-yellow-400 transition transform hover:scale-105 shadow-lg">
+                    <i class="fas fa-motorcycle mr-2"></i> PESAN SEKARANG
+                </a>
+                <a href="#franchise" class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-red-800 transition">
+                    <i class="fas fa-handshake mr-2"></i> GABUNG MITRA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-20 px-4 container mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-kulturRed mb-2 uppercase">Menu Favorit Kami</h2>
+            <div class="w-24 h-1 bg-kulturYellow mx-auto rounded"></div>
+            <p class="mt-4 text-gray-600">Hidangan kulit ayam krispi dengan nasi hangat, serundeng gurih, dan sambal bawang spesial.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300">
+                <img src="menu-original.jpg" alt="Nasi Kultur Original" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-1 text-kulturRed">Nasi Kultur Original</h3>
+                    <p class="text-gray-600 text-sm italic mb-2">Nasi + Kulit Krispi + Serundeng + Sambal.</p>
+                    <p class="text-gray-500 text-xs uppercase font-semibold">Best Seller</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300">
+                <img src="menu-spesial.jpg" alt="Nasi Kultur Spesial" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-1 text-kulturRed">Nasi Kultur Spesial</h3>
+                    <p class="text-gray-600 text-sm italic mb-2">Original + Telur Mata Sapi Lembut.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300">
+                <img src="menu-komplit.jpg" alt="Nasi Kultur Komplit" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-1 text-kulturRed">Nasi Kultur Komplit</h3>
+                    <p class="text-gray-600 text-sm italic mb-2">Nasi + Kulit + Ayam Goreng + Telur + Sambal.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300">
+                <img src="geprek-original.jpg" alt="Ayam Geprek Original" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-1 text-kulturRed">Ayam Geprek Original</h3>
+                    <p class="text-gray-600 text-sm italic mb-2">Ayam Geprek Sambal Bawang + Kulit Krispi.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300">
+                <img src="geprek-keju.jpg" alt="Ayam Geprek Keju" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-1 text-kulturRed">Ayam Geprek Keju</h3>
+                    <p class="text-gray-600 text-sm italic mb-2">Ayam Geprek dengan Parutan Keju Melimpah.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300">
+                <img src="geprek-mozza.jpg" alt="Ayam Geprek Mozzarella" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-1 text-kulturRed">Geprek Mozzarella</h3>
+                    <p class="text-gray-600 text-sm italic mb-2">Ayam Geprek dengan Lelehan Keju Mozzarella.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="py-16 bg-white border-y border-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-kulturRed mb-6 uppercase">Pesan Online (Delivery)</h2>
+            <p class="mb-10 text-gray-600 max-w-2xl mx-auto">Lapar tapi mager? Kami siap antar ke tempatmu. Klik tombol di bawah untuk pesan langsung:</p>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-6 items-center flex-wrap">
+                <a href="https://gofood.link/a/F5VStLQ" target="_blank" class="w-full md:w-auto flex items-center justify-center bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-8 rounded-xl transition transform hover:scale-105 shadow-md">
+                    <i class="fas fa-utensils mr-3 text-xl"></i> Pesan via GoFood
+                </a>
+                
+                <a href="https://shopee.co.id/universal-link/now-food/shop/20711943?deep_and_deferred=1&shareChannel=copy_link" target="_blank" class="w-full md:w-auto flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-xl transition transform hover:scale-105 shadow-md">
+                    <i class="fas fa-shopping-bag mr-3 text-xl"></i> Pesan via ShopeeFood
+                </a>
+
+                <a href="https://r.grab.com/g/6-20251219_084348_bf240ec73d514e8f8a67218a7c1d6485_MEXMPS-6-C3NZA7BDV6KGDA" target="_blank" class="w-full md:w-auto flex items-center justify-center bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-xl transition transform hover:scale-105 shadow-md">
+                    <i class="fas fa-motorcycle mr-3 text-xl"></i> Pesan via GrabFood
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="franchise" class="py-20 px-4 bg-gray-900 text-white">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-kulturYellow mb-4 uppercase">Peluang Kemitraan</h2>
+                    <p class="mb-6 text-gray-300 leading-relaxed">
+                        Ingin memiliki bisnis kuliner viral dengan sistem yang sudah teruji? Nasi Kultur membuka peluang Franchise bagi Anda. Produk teruji, manajemen profesional, dan legalitas yang lengkap.
+                    </p>
+                    
+                    <div class="bg-gray-800 p-6 rounded-lg border-l-4 border-kulturYellow mb-8 shadow-inner">
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i class="fas fa-shield-alt mr-2 text-kulturYellow"></i> LEGALITAS TERJAMIN
+                        </h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-400 mt-1 mr-3"></i>
+                                <span><strong>NIB (OSS):</strong> Terdaftar secara resmi di Indonesia.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-400 mt-1 mr-3"></i>
+                                <span><strong>Halal:</strong> Bahan baku & proses produksi standar halal.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-400 mt-1 mr-3"></i>
+                                <span><strong>HAKI:</strong> Brand terdaftar di DJKI.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/6289515005757?text=Halo%20Nasi%20Kultur,%20saya%20tertarik%20dengan%20info%20kemitraan%20franchise." class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-10 rounded-full transition shadow-lg animate-pulse">
+                        <i class="fab fa-whatsapp mr-2"></i> Hubungi Tim Franchise
+                    </a>
+                </div>
+                <div class="md:w-1/2 bg-white rounded-2xl p-2 transform rotate-2 shadow-2xl">
+                    <img src="menu-komplit.jpg" alt="Bisnis Nasi Kultur" class="rounded-xl w-full h-96 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 bg-kulturRed text-white text-center">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl font-bold mb-10 uppercase tracking-wide">Ulasan Bintang 5</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-red-800 p-8 rounded-2xl shadow-md border border-red-900">
+                    <div class="text-kulturYellow text-lg mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="italic text-sm leading-relaxed text-red-100">"Kulitnya krispi banget ga alot, sambelnya mantap. Best lah pokoknya buat makan siang!"</p>
+                    <p class="mt-4 font-bold text-kulturYellow">- User GrabFood</p>
+                </div>
+                <div class="bg-red-800 p-8 rounded-2xl shadow-md border border-red-900">
+                    <div class="text-kulturYellow text-lg mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="italic text-sm leading-relaxed text-red-100">"Ayam geprek mozzarellanya juara. Kejunya ga pelit. Pengiriman cepat."</p>
+                    <p class="mt-4 font-bold text-kulturYellow">- User ShopeeFood</p>
+                </div>
+                <div class="bg-red-800 p-8 rounded-2xl shadow-md border border-red-900">
+                    <div class="text-kulturYellow text-lg mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="italic text-sm leading-relaxed text-red-100">"Anak-anak suka kulitnya, saya suka sambelnya. Rasa konsisten banget dari dulu."</p>
+                    <p class="mt-4 font-bold text-kulturYellow">- User GoFood</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gray-800 text-gray-400 py-12 border-t border-gray-700">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            <div>
+                <h3 class="text-white text-xl font-bold mb-6">NASI KULTUR</h3>
+                <p class="mb-3 flex items-start"><i class="fas fa-map-marker-alt mr-3 text-kulturYellow mt-1"></i> Jl. Mantenan No.60, Mertoyudan, Magelang, Jawa Tengah 56172</p>
+                <p class="mb-3 flex items-center"><i class="fab fa-whatsapp mr-3 text-kulturYellow"></i> 0895-1500-5757</p>
+                <p class="mb-3 flex items-center"><i class="fas fa-clock mr-3 text-kulturYellow"></i> 10.00 – 23.30 WIB (Setiap Hari)</p>
+                
+                <div class="flex space-x-5 mt-6">
+                    <a href="https://www.instagram.com/nasikultur" target="_blank" class="text-white hover:text-pink-500 text-2xl transition"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/6289515005757" target="_blank" class="text-white hover:text-green-500 text-2xl transition"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-white text-xl font-bold mb-6">LOKASI KAMI</h3>
+                <div class="w-full h-48 bg-gray-700 rounded-xl overflow-hidden shadow-inner">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3954.341398207186!2d110.2208157!3d-7.5180625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a8e1dd0ad9441%3A0x8389237dab3884a2!2sNASI%20KULTUR!5e0!3m2!1sid!2sid!4v1742968173451!5m2!1sid!2sid" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <a href="https://maps.app.goo.gl/ChIJQfSt0B2Pei4RooQ4q30jiYM" target="_blank" class="text-sm text-kulturYellow hover:underline mt-3 inline-block font-semibold">Buka di Aplikasi Google Maps</a>
+            </div>
+
+            <div class="md:col-span-2 lg:col-span-1">
+                <h3 class="text-white text-xl font-bold mb-6">TENTANG KAMI</h3>
+                <p class="text-sm leading-relaxed italic">
+                    Nasi Kultur adalah perwujudan dari rasa syukur atas kelezatan kulit ayam krispi yang dipadukan dengan kearifan lokal sambal Nusantara. Kami berkomitmen menjaga rasa dan kualitas di setiap piring yang kami sajikan.
+                </p>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-700 text-xs tracking-widest uppercase">
+            © 2025 Nasi Kultur Indonesia. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close menu when clicking link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
